@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 10 - Calculador</title>
+    <script src="js/ejercicio10.js"></script>
+    <link rel="stylesheet" href="css/ejercicio10.css">
+</head>
+<body>
+
+    <div class="contenedor-formulario">
+        <h1>Convertir grados Celsius a Fahrenheit</h1>
+        <p class="subtitulo">Escríbelo y te daré el resultado</p>
+
+        <form> 
+            <label>Celsius</label>
+            <input type="number" class="numero" id="numero" placeholder="Ingresa número" required>
+            <button type="button" onclick="conversion()" class="boton-enviar">Convertir</button>
+            <label>Fahrenheit</label>
+            <input type="number" class="resultado" id="resultado" readonly>
+        </form>
+    </div>
+
+</body>
+</html>
