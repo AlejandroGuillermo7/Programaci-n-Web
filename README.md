@@ -24,6 +24,9 @@ El proyecto está organizado de la siguiente manera de forma básica:
 * `js/` -> Carpeta destinada a los scripts de JavaScript.
 * `README.md` -> Documentación actual del proyecto.
 
+## Como ver los trabajos
+Despliegue en Línea El proyecto completo está alojado y funcionando mediante GitHub Pages, permitiendo la interacción con los formularios y el código JavaScript en un entorno real.[https://alejandroguillermo7.github.io/Programaci-n-Web/]
+
 
 ## Cómo Ejecutar el Proyecto
 
