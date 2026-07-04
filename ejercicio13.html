@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio - 13 Votar</title>
+    <script src="js/ejercicio13.js"></script>
+    <link rel="stylesheet" href="css/ejercicio13.css">
+</head>
+<body>
+    <div class="contenedor">
+        <h1>Votaciones</h1>
+        <p>Ingresa la edad a validar</p>
+    
+        <form>
+            
+            <div class="caja_superio">
+                <label>Ingresa tu edad</label>
+                <input type="number" class="edad" id="edad" >
+            </div>
+            
+            <button type="button"  class="boton-conversion" onclick="validacion()">
+                Verificar
+            </button>
+
+            <div class="caja_inferior">
+                <label>Verificación</label>
+                <input type="text" class="respuesta" id="respuesta" readonly>
+            </div>
+        
+        </form>
+
+    </div>
+</body>
+</html>

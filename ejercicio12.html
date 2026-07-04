@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio - 12 Calculadora</title>
+    <script src="js/ejercicio12.js"></script>
+    <link rel="stylesheet" href="css/ejercicio12.css">
+</head>
+<body>
+    <div class = "contenedor">
+        <h1>Convertir Pesos Mexicanos a Dolares</h1>
+        <p class="subtitulo">Escríbelo y te daré el resultado</p>
+        <form>
+            <div class="campo_superior">
+                <label>Pesos Mexicanos 💰</label>
+                <input type="number" class="p_mexicanos" id="p_mexicanos">
+            </div>
+            <button  type= "button" class="boton-conversion" onclick="conversionMD()"> 
+                Conversión
+            </button>
+            <div class="campo_inferior">
+                <label>Dolares 💵</label>
+                <input type="number" class="dolares" id="dolares" readonly>
+            </div>
+
+       </form>
+    </div>
+</body>
+</html>
