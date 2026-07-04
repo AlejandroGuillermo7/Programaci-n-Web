@@ -2,7 +2,6 @@
 
 Este repositorio contiene la colección de ejercicios prácticos desarrollados para la asignatura de **Programación Web**, correspondientes a la **Actividad 1**.
 
-El objetivo principal es construir una interfaz limpia y accesible que sirva como menú o portafolio para navegar a través de los diferentes ejercicios solicitados en clase.
 
 
 
@@ -10,7 +9,7 @@ El objetivo principal es construir una interfaz limpia y accesible que sirva com
 
 * **HTML5:** Estructuración semántica de la página y los enlaces para cada ejercicio.
 * **CSS3:** Diseño responsivo mediante bloques alineados (`inline-block`), estilización de botones y personalización de fuentes y colores.
-* **JS:**
+* **JS**
 
 
 
@@ -19,11 +18,14 @@ El objetivo principal es construir una interfaz limpia y accesible que sirva com
 El proyecto está organizado de la siguiente manera de forma básica:
 
 * `index.html` - Página principal que sirve como menú visual (la cuadrícula de ejercicios).
-* `ejercicios` - Carpeta donde se almacenan los archivos individuales de cada práctica (ejercicio 1, ejercicio 2, etc.).
+* `ejercicios` - Archivos individuales de cada práctica (ejercicio 1, ejercicio 2, etc.).
 * `css/` -> Carpeta con los archivos de estilos (`index.css`, `ejercicio8.css`, etc.).
 * `img/` -> Carpeta destinada a las imágenes del proyecto.
 * `js/` -> Carpeta destinada a los scripts de JavaScript.
 * `README.md` -> Documentación actual del proyecto.
+
+## Como ver los trabajos
+Despliegue en Línea El proyecto completo está alojado y funcionando mediante GitHub Pages, permitiendo la interacción con los formularios y el código JavaScript en un entorno real.[https://alejandroguillermo7.github.io/Programaci-n-Web/]
 
 
 ## Cómo Ejecutar el Proyecto
