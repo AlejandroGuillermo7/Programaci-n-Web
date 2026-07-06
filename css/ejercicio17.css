@@ -1,0 +1,106 @@
+:root {
+    --color-primario: #414244;
+    --color-secundario: #4ccaf083;
+    --color-fondo: #95fbff;
+    --color-texto: #2B2D42;
+    --color-borde: #E9ECEF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #a1d6d8;
+    color: var(--color-texto);
+    line-height: 1.6;
+    padding: 40px 20px;
+}
+
+.contenedor {
+    max-width: 600px;
+    margin: 0 auto;
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 1, 0.05);
+}
+
+h1 {
+    font-size: 28px;
+    color: var(--color-primario);
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+p {
+    font-size: 20px;
+    color: var(--color-primario);
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+input {
+    width: 100%;
+    padding: 14px 18px;
+    border: 1px solid var(--color-borde);
+    border-radius: 8px;
+    color: var(--color-texto);
+    font-family: 'Inter', sans-serif;
+    font-size: 18px;
+    margin-bottom: 18px;
+    transition: all 0.3s;
+}
+
+input:focus {
+    border-color: var(--color-secundario);
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(76, 201, 240, 0.2);
+}
+
+.boton-suma {
+    background-color: #2495d6;
+    color: white;
+    border: none;
+    padding: 14px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-bottom: 18px;
+    transition: background 0.3s;
+    width: 100%;
+}
+
+.boton-suma:hover {
+    background-color: #1c78ad;
+}
+
+#lista-tareas {
+    list-style: none;
+}
+
+.tarea-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 16px;
+    border: 1px solid var(--color-borde);
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.boton-eliminar {
+    background-color: #d62424;
+    color: white;
+    border: none;
+    padding: 6px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.boton-eliminar:hover {
+    background-color: #a81c1c;
+}

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Numeros</title>
+    <link rel="stylesheet" href="css/ejercicio16.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="js/ejercicio16.js" ></script>
+    
+</head>
+<body>
+
+<div class="contenedor">
+    <h1>CÁLCULADORA + - * /</h1>
+    <div class="contenedor-item">
+        <h2>Ingresa los números</h2>
+        <label>Número 1: </label>
+        <input type="text" id="numero1">
+        <label>Número 2: </label>
+        <input type="text" id="numero2">
+    </div>
+    <div class="contenedor-item">
+        <button type="button" onclick="calcularOperacion('suma')" class="boton-suma">SUMA</button>
+        <button type="button" onclick="calcularOperacion('resta')" class="boton-resta">RESTA</button>
+        <button type="button" onclick="calcularOperacion('multiplicacion')" class="boton-mult">MULTIPLICACIÓN</button>
+        <button type="button" onclick="calcularOperacion('division')" class="boton-div">DIVISIÓN</button>
+    </div>
+    <div class="contenedor-item">
+        <label>Resultado: </label>
+        <input type="text" id="resultado" readonly>
+    </div>
+</div>
+</body>
+</html>
